@@ -4,6 +4,7 @@
 
 2)далее Apps --> Development
 
+(Media/3.png)
 
 3)CREATE A NEW APP
 
@@ -11,8 +12,15 @@
 - Select Application Type --> Multiplayer Game
 - Select Photon SDK  --> Pun
 - Остальное можно не заполнять
+
+
 5) Далее снова перемещаетесь в Apps --> Development и там над именем будет записанно маленьким шрифтом id, нажимаете на него и копируете
+
+(Media/2.png)
+
 6) После чего перемещаетесь в Unity и ищете в поиске "Photon Server Settings" и в Server/Cloud Settings --> App id PUN --> вставляете туда скопированный id
+
+(Media/4.png)
 
 7) теперь нужно вернутся на сайт и выбрать свой сервер, нажимаете кнопку MANAGE и листаете в самый низ, там будут допустимые регионы, вводите туда какой нибудб ru;eu;us; <-- таким образом 
 8)После чего снова перемещаетесь в Unity и в Photon Server Settings в строке Dev Region вводите один из них (либо же все в месте)
