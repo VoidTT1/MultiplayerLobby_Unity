@@ -1,7 +1,7 @@
 # MultiplayerLobby_Unity
 
 Готовое лобби для мультиплеера на Photon Engine
-Для работы посмотрите [туториал](<>)
+Для работы посмотрите [туториал](<https://github.com/VoidTT1/MultiplayerLobby_Unity/blob/main/Tutorial.md>)
 
 Как такового визуала в проекте нету*
 
